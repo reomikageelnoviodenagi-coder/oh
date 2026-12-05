@@ -1,0 +1,11 @@
+{
+  "key.categories.saiyanpower": "Saiyan Power",
+  "key.saiyanpower.menu": "Open Power Menu",
+  "key.saiyanpower.ssj": "Super Saiyan (toggle)",
+  "key.saiyanpower.kaioken": "Kaioken (toggle)",
+  "key.saiyanpower.kamehameha": "Kamehameha",
+  "key.saiyanpower.ki_blast": "Ki Blasts",
+  "key.saiyanpower.genkidama": "Genkidama",
+  "entity.saiyanpower.ki_blast": "Ki Blast",
+  "entity.saiyanpower.genkidama": "Genkidama"
+}
